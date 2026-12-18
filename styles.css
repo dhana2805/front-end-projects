@@ -1,0 +1,417 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f4ef;
+    color: #102b3a;
+}
+
+.navbar {
+    min-height: 75px;
+    background: #061d2b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #d7b56d;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d7b56d;
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(90deg, rgba(3,20,33,.85), rgba(3,20,33,.2)),
+    url("https://images.unsplash.com/photo-1548574505-5e239809ee19?w=1800")
+    center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 80px);
+    line-height: 1.1;
+    margin: 20px 0;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+.gold {
+    color: #c59d52;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #c49c57;
+    border: 1px solid #c49c57;
+    padding: 14px 25px;
+    color: #071e2b;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.main-btn:hover {
+    background: transparent;
+    color: #c49c57;
+}
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin: 15px 0;
+    letter-spacing: 2px;
+}
+
+.section h3 {
+    margin: 15px 0;
+}
+
+.dark {
+    background: #071f2e;
+    color: white;
+}
+
+.overview {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 30px;
+    align-items: center;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.overview img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ship-info {
+    padding: 20px;
+}
+
+.ship-info h2 {
+    color: #c49c57;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.stats div {
+    background: rgba(196,156,87,.1);
+    border: 1px solid rgba(196,156,87,.4);
+    padding: 20px;
+    text-align: center;
+}
+
+.stats strong,
+.stats span {
+    display: block;
+}
+
+.stats strong {
+    font-size: 25px;
+    color: #c49c57;
+}
+
+.stats span {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 35px;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background: #c49c57;
+    color: #071f2e;
+    padding: 17px 15px;
+}
+
+td {
+    padding: 17px 15px;
+    border-bottom: 1px solid rgba(196,156,87,.25);
+}
+
+.dark tbody tr:hover {
+    background: #17394b;
+}
+
+.light-table th {
+    background: #102f40;
+    color: white;
+}
+
+.light-table td {
+    border-color: #ddd;
+}
+
+.cabin-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+    background: #102f40;
+    margin-top: 40px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cabin-card img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.cabin-details {
+    padding: 35px;
+}
+
+.cabin-details p {
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.dining-grid,
+.experience-grid,
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.food-card,
+.experience,
+.package {
+    background: white;
+    color: #102b3a;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.food-card:hover,
+.experience:hover,
+.package:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img,
+.experience img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-card h3,
+.experience h3 {
+    color: #a17b38;
+    margin: 20px 10px;
+}
+
+.food-card p,
+.experience p {
+    padding: 5px 15px;
+    line-height: 1.5;
+}
+
+.package {
+    padding: 35px 20px;
+    border: 1px solid #d6bd8d;
+}
+
+.package h3 {
+    letter-spacing: 3px;
+}
+
+.package h2 {
+    color: #a17b38;
+    font-size: 30px;
+    margin: 25px 0;
+}
+
+.package p {
+    margin: 15px 0;
+}
+
+.package .main-btn {
+    margin-top: 20px;
+}
+
+.featured {
+    background: #102f40;
+    color: white;
+    transform: scale(1.04);
+}
+
+.offer {
+    color: #bd9148;
+    margin-top: 45px;
+}
+
+footer {
+    background: #041722;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #c49c57;
+    letter-spacing: 4px;
+}
+
+@media (max-width: 900px) {
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .overview,
+    .cabin-card {
+        grid-template-columns: 1fr;
+    }
+
+    .dining-grid,
+    .experience-grid,
+    .package-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 20px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 40px 7%;
+    }
+
+    .section {
+        padding: 55px 5%;
+    }
+
+    .section h2 {
+        font-size: 25px;
+    }
+
+    .dining-grid,
+    .experience-grid,
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured {
+        transform: none;
+    }
+
+    .cabin-card img {
+        height: 280px;
+    }
+
+    .stats {
+        gap: 10px;
+    }
+}
